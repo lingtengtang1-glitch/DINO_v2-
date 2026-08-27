@@ -121,7 +121,3 @@ ros2 topic echo /virtual_pose       # 看 768 维特征
 - **DINOv2 权重在哪**：`~/.cache/torch/hub/`，首次运行自动下载，勿移动。
 - **rclpy 找不到 torch**：确认已 `export PYTHONPATH=$HOME/pytorch_venv/lib/python3.10/site-packages:$PYTHONPATH`。
 - **numpy 版本冲突**：`~/pytorch_venv/bin/pip install "numpy<2"`。
-
-## 12. 维护者
-
-- lz
