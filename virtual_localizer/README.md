@@ -114,10 +114,3 @@ ros2 topic echo /virtual_pose       # 看 768 维特征
 - [ ] 位姿回归训练（scripts/train.py）
 - [ ] 切换到发布 PoseStamped 6-DoF 位姿
 
-## 11. 常见问题
-
-- **nvcc 找不到**：`export PATH=/usr/local/cuda/bin:$PATH`。
-- **xFormers not available**：无害警告，用回退注意力实现，不影响结果。
-- **DINOv2 权重在哪**：`~/.cache/torch/hub/`，首次运行自动下载，勿移动。
-- **rclpy 找不到 torch**：确认已 `export PYTHONPATH=$HOME/pytorch_venv/lib/python3.10/site-packages:$PYTHONPATH`。
-- **numpy 版本冲突**：`~/pytorch_venv/bin/pip install "numpy<2"`。
