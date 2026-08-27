@@ -1,0 +1,4 @@
+# 非 ROS 依赖，已装在 ~/pytorch_venv，运行时用 PYTHONPATH 引入
+torch==2.7.1+cu118
+torchvision==0.22.1
+numpy<2
